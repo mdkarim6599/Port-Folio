@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="64" viewBox="0 0 256 64">
+  <defs>
+    <linearGradient id="g" x1="0%" x2="100%" y1="0%" y2="0%">
+      <stop offset="0%" stop-color="#dc143c" />
+      <stop offset="100%" stop-color="#ff4d6d" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#1a1212"/>
+  <text x="50%" y="55%" font-family="Poppins, Inter, Arial, sans-serif" font-weight="700" font-size="36" fill="url(#g)" text-anchor="middle" dominant-baseline="middle">K@Ř|₥</text>
+</svg>
